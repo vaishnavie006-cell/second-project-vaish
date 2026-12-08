@@ -1,5 +1,5 @@
-<!DOCTYPE html>
+<html>
 <body>
-	<h1>my name is VAISHU</h1>
+<title>MY FIRST PROJECT</title>
 </body>
 </html>
